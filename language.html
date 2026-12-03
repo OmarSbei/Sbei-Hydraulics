@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Choose language | S&S Hydraulics</title>
+  <meta name="robots" content="noindex" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&family=Cairo:wght@400;600;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>
+    (function () {
+      var theme = 'dark';
+      try { theme = localStorage.getItem('ss-theme') || 'dark'; } catch (e) {}
+      document.documentElement.setAttribute('data-theme', theme);
+      document.documentElement.classList.add('js');
+    })();
+  </script>
+</head>
+<body class="lang-page">
+  <main class="lang-card">
+    <a href="index.html" class="nav-logo" aria-label="S&S Hydraulics">
+      <img class="logo-img" src="assets/logo.png" width="46" height="46" alt="" />
+      <span class="nav-logo-text" style="font-size:22px;">S&S Hydraulics</span>
+    </a>
+    <h1>Choose your language</h1>
+    <p>اختر لغتك المفضلة</p>
+    <div class="lang-options">
+      <a class="lang-option" href="index.html"><strong>English</strong><span>Hydraulic solutions &amp; engineering</span></a>
+      <a class="lang-option" href="arabic.html" lang="ar" dir="rtl"><strong>العربية</strong><span>حلول وهندسة هيدروليكية</span></a>
+    </div>
+  </main>
+</body>
+</html>
